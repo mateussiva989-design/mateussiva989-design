@@ -8,9 +8,9 @@
 
 ## 👨‍💻 Sobre mim
 
-Estou construindo minha trajetória na área de tecnologia por meio dos estudos e do desenvolvimento de projetos práticos. Tenho interesse em aprender, resolver problemas e transformar ideias em aplicações funcionais.
+Estou construindo minha trajetória na área de tecnologia por meio dos estudos e do desenvolvimento de projetos práticos. Cursei o Ensino Médio em uma escola pública, junto com o ensino técnico em **Análise e Desenvolvimento de Sistemas**.
 
-Este espaço reúne meus projetos, estudos e minha evolução na área de desenvolvimento.
+Tenho interesse em aprender, resolver problemas e transformar ideias em aplicações funcionais. Este espaço reúne meus projetos, estudos e minha evolução na área de desenvolvimento.
 
 ## 🛠️ Tecnologias
 
@@ -27,7 +27,9 @@ Atualmente, tenho contato com:
 
 ### ☀️ Solaris — Energia Solar
 
-Projeto web educativo e interativo sobre energia solar, tecnologia e sustentabilidade. Desenvolvido com HTML, CSS e JavaScript, inclui navegação por seções, carrossel, alternância de tema e uma área administrativa integrada ao Supabase.
+Projeto web educativo e interativo sobre energia solar, tecnologia e sustentabilidade. Desenvolvido em equipe com colegas da escola como **projeto final do curso técnico de Análise e Desenvolvimento de Sistemas**.
+
+O projeto foi desenvolvido com HTML, CSS e JavaScript e inclui navegação por seções, carrossel, alternância de tema e uma área administrativa integrada ao Supabase.
 
 ➡️ **[Acessar o repositório do Projeto Solaris](https://github.com/mateussiva989-design/projeto-solaris)**
 
